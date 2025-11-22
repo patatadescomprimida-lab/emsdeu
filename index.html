@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Página con contraseña</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #111;
+            color: #eee;
+            text-align: center;
+            padding-top: 100px;
+        }
+        #contenido {
+            display: none;
+        }
+        input {
+            padding: 10px;
+            font-size: 18px;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Ingresa la contraseña</h1>
+<input type="password" id="password" placeholder="Contraseña">
+<button onclick="verificar()">Entrar</button>
+
+<div id="contenido">
+    <h2>✔ Contraseña correcta</h2>
+    <p>EN LAS CLOACAS DEL MAPA ORIGINAL LA LLAVE ROJA SE ENCUENTRA, BUSCA CON LA FOTO.</p>
+</div>
+
+<script>
+function verificar() {
+    const clave = "ELMAYORSECRETODELUNIVERSO"; //
+    const user = document.getElementById("password").value;
+
+    if (user === clave) {
+        document.getElementById("contenido").style.display = "block";
+    } else {
+        alert("Contraseña incorrecta");
+    }
+}
+</script>
+
+</body>
+</html>
